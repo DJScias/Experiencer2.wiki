@@ -5,6 +5,39 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.2.0] - 2024-09-07
+
+### Added
+- Add two new options introduced to reputations in The War Within (also found in the upper right corner on the reputations panel):
+    - "Reputation Filter" lets you filter your reputations between All, Warband and your Character.
+	- "Show Legacy Reputation" toggles all the reputations prior to The War Within.
+
+### Changed
+- Rewrote the behavior of "Auto add to Recent Reputations list" and "Auto switch bar to last gained reputation".
+    - Auto-add has no noticeable end-user changes that are worth mentioning.
+	- Auto switch now works correctly even if "auto add" is not checked.
+		- However, it will always add the switched reputation to Recent Reputations, regardless of the "auto add" setting.
+    - Should completely fix [#10](https://github.com/DJScias/Experiencer2/issues/10), thanks to Github users Demonicka and JBabbb for helping track this down.
+
+## [6.1.9] - 2024-09-07
+
+### Changed
+- Rewrote the reputation list coding. This should work a bit more straightforward and solves some quirks.
+    - For example: Brann Bronzebread being part of "The Severed Threads" (which he's not last I checked).
+
+### Fixed
+- Nil check for `factionData` in `GetFactionActive`.
+
+## [6.1.8] - 2024-09-06
+
+### Fixed
+- Warband (Account-Wide) reputation gains were not properly counted and auto-switching did not work as a result (fully fixes [#10](https://github.com/DJScias/Experiencer2/issues/10)).
+
+## [6.1.7] - 2024-09-05
+
+### Fixed
+- Auto-switching reputation from no tracked reputation could caues issues (fixes [#10](https://github.com/DJScias/Experiencer2/issues/10)).
+
 ## [6.1.6] - 2024-08-23
 
 ### Fixed
